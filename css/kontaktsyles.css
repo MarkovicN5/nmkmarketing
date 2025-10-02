@@ -1,0 +1,35 @@
+main{
+  max-width: 1200px;
+  height: 400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.main__leva__strana{
+  width: 800px;
+}
+
+.kontakt__title{
+  font-weight: bold;
+  font-size: 65px;
+  margin-top: 20px;
+}
+
+.kontakt__desc{
+  font-size: 18px;
+  margin-top: 20px;
+  color: rgb(88, 85, 108);
+}
+
+.kontakt__subtitle{
+  margin-top: 50px;
+  border: 1px solid #403847;
+  padding: 12px;
+  border-radius: 10px;
+  width: fit-content;
+}
+
+
